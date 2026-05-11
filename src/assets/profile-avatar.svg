@@ -1,0 +1,21 @@
+<svg width="320" height="320" viewBox="0 0 320 320" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="56" y1="40" x2="276" y2="288" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#E6E9EF"/>
+      <stop offset="1" stop-color="#C7CFD9"/>
+    </linearGradient>
+    <linearGradient id="shirt" x1="88" y1="202" x2="250" y2="286" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#303949"/>
+      <stop offset="1" stop-color="#1D2430"/>
+    </linearGradient>
+  </defs>
+  <rect width="320" height="320" rx="64" fill="url(#bg)"/>
+  <circle cx="160" cy="124" r="66" fill="#F0D4C2"/>
+  <path d="M104 118C104 87.0721 129.072 62 160 62C190.928 62 216 87.0721 216 118V132H104V118Z" fill="#232B37"/>
+  <path d="M109 131C121 143.667 137.583 150 158.75 150C179.917 150 196.667 143.667 209 131V152C209 180.719 185.719 204 157 204H161C132.281 204 109 180.719 109 152V131Z" fill="#F0D4C2"/>
+  <path d="M96 280C96 238.026 130.026 204 172 204H176C217.974 204 252 238.026 252 280V320H96V280Z" fill="url(#shirt)"/>
+  <path d="M145 204H191V222C191 238.016 178.016 251 162 251H174C157.984 251 145 238.016 145 222V204Z" fill="#E8C4AE"/>
+  <circle cx="136" cy="126" r="6" fill="#232B37"/>
+  <circle cx="184" cy="126" r="6" fill="#232B37"/>
+  <path d="M143 157C147.833 163 153.667 166 160.5 166C167.333 166 173.167 163 178 157" stroke="#A86B56" stroke-width="6" stroke-linecap="round"/>
+</svg>
